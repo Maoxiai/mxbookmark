@@ -1,6 +1,6 @@
 {
   "name": "mxbookmark",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "private": true,
   "description": "MxBookmark (猫夏AI书签管理器): AI bookmark manager for Chrome side panel with multi-root organization, cleanup, link checks and insights.",
   "license": "MIT",

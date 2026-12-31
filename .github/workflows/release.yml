@@ -91,6 +91,6 @@ jobs:
       - name: Upload ZIP packages as fallback artifact
         uses: actions/upload-artifact@v4
         with:
-          name: bookmark-otter-release-zips
-          path: .output/bookmark-otter-*.zip
+          name: mxbookmark-release-zips
+          path: .output/mxbookmark-*.zip
           retention-days: 30

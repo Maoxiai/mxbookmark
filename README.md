@@ -80,11 +80,11 @@
 
 执行生产构建后，加载 .output/chrome-mv3：
 
-~~~bash
+```bash
 bun run build
 # 或
 pnpm run build
-~~~
+```
 
 在 Chrome 中：
 
@@ -100,17 +100,17 @@ pnpm run build
 
 环境要求：Node.js 20+，推荐使用 [Bun](https://bun.sh) 或 pnpm。
 
-~~~bash
+```bash
 bun install
 bun run dev
-~~~
+```
 
 也可以使用 pnpm：
 
-~~~bash
+```bash
 pnpm install
 pnpm run build
-~~~
+```
 
 ## 使用 AI 助手
 
@@ -122,17 +122,17 @@ pnpm run build
 
 常用示例：
 
-~~~text
+```text
 把所有书签，包括书签栏、其他书签和移动设备书签，按主题整理到书签栏的新文件夹中。
-~~~
+```
 
-~~~text
+```text
 只整理移动设备书签，按主题分类，并继续保留在移动设备书签里。
-~~~
+```
 
-~~~text
+```text
 整理全部书签，但不要改动 @工作，同时把其他书签里的资料整理到书签栏。
-~~~
+```
 
 支持的 AI 提供商：Google Gemini、OpenAI、Anthropic、xAI、Groq、DeepSeek。
 
@@ -148,26 +148,26 @@ pnpm run build
 
 ## 技术栈
 
-| 层次 | 技术 |
-| :--- | :--- |
-| 扩展框架 | WXT + Manifest V3 |
-| 界面 | React 19 + TypeScript |
-| 样式 | Tailwind CSS v4、Base UI、shadcn/ui |
-| AI | Vercel AI SDK，支持六家 AI 提供商 |
-| 图标 | 自绘 SVG 矢量标志与多尺寸 PNG |
-| 工程工具 | Oxlint、Oxfmt、web-ext |
+| 层次     | 技术                                |
+| :------- | :---------------------------------- |
+| 扩展框架 | WXT + Manifest V3                   |
+| 界面     | React 19 + TypeScript               |
+| 样式     | Tailwind CSS v4、Base UI、shadcn/ui |
+| AI       | Vercel AI SDK，支持六家 AI 提供商   |
+| 图标     | 自绘 SVG 矢量标志与多尺寸 PNG       |
+| 工程工具 | Oxlint、Oxfmt、web-ext              |
 
 ## 常用命令
 
-| 命令 | 作用 |
-| :--- | :--- |
-| bun run dev | 启动 Chrome 开发模式 |
-| bun run build | 构建 Chrome MV3 版本到 .output/chrome-mv3 |
-| bun run build:firefox | 构建 Firefox 版本 |
-| bun run compile | TypeScript 类型检查 |
-| bun run lint | 运行 Oxlint |
-| bun run fmt:check | 检查格式 |
-| bun run zip | 生成 Chrome 扩展压缩包 |
+| 命令                  | 作用                                      |
+| :-------------------- | :---------------------------------------- |
+| bun run dev           | 启动 Chrome 开发模式                      |
+| bun run build         | 构建 Chrome MV3 版本到 .output/chrome-mv3 |
+| bun run build:firefox | 构建 Firefox 版本                         |
+| bun run compile       | TypeScript 类型检查                       |
+| bun run lint          | 运行 Oxlint                               |
+| bun run fmt:check     | 检查格式                                  |
+| bun run zip           | 生成 Chrome 扩展压缩包                    |
 
 使用 pnpm 时将命令中的 bun run 换成 pnpm run 即可。
 
